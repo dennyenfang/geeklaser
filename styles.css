@@ -42,3 +42,6 @@
 .image-feature .feature-copy p{color:#52636e}.image-feature .feature-copy .eyebrow{color:var(--blue)}\n\n
 
 .brand-title{font-size:17px;font-weight:800;letter-spacing:.04em}.footer .brandmark{border-color:#a9bac4;color:#8cc9df}.footer .brand-title{color:#fff}@media(max-width:640px){.contact-facts{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.contact-facts>*{white-space:nowrap;overflow-wrap:normal}.contact-block,.contact-item,.form{min-width:0}.contact-item strong,.contact-item strong a{display:block;white-space:nowrap;font-size:14px}.form-layout{grid-template-columns:minmax(0,1fr);gap:26px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.footer li{white-space:nowrap}.nav-cta{white-space:nowrap;flex-shrink:0}.brandmark{width:54px;height:54px;flex-basis:54px}.brand-title{font-size:15px}}
+
+.brandmark{width:132px;height:42px;flex:0 0 132px;font:800 16px/1 Manrope,sans-serif;letter-spacing:.015em;white-space:nowrap}
+@media(max-width:640px){.brandmark{width:108px;height:40px;flex-basis:108px;font-size:14px}}
