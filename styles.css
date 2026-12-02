@@ -45,3 +45,11 @@
 
 .brandmark{width:132px;height:42px;flex:0 0 132px;font:800 16px/1 Manrope,sans-serif;letter-spacing:.015em;white-space:nowrap}
 @media(max-width:640px){.brandmark{width:108px;height:40px;flex-basis:108px;font-size:14px}}
+
+/* Use the supplied GeekLaser artwork in the shared header and footer. */
+.brandmark{display:block;width:160px;height:auto;max-height:42px;flex:0 0 auto;border:0;object-fit:contain}
+@media(max-width:640px){.brandmark{width:132px;max-height:36px;flex-basis:132px}}
+
+
+@media(max-width:640px){.brand{gap:8px}.brandmark{width:116px;max-height:28px;flex-basis:116px}}
+@media(max-width:360px){.brand-title{display:none}.brandmark{width:106px;max-height:25px;flex-basis:106px}}
